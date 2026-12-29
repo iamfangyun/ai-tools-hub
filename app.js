@@ -93,6 +93,21 @@ const CATEGORIES = [
 // ─── TOOLS DATA (placeholder — replace with real data) ──────
 const TOOLS = [
   {
+    id: 'lobbyclip',
+    name: 'LobbyClip',
+    name_zh: 'LobbyClip',
+    icon: '📸',
+    category: 'video',
+    pricing: 'paid',
+    description: 'Combines two photos into hotel-lobby duo videos; free layout previews and paid MP4 generation.',
+    description_zh: '将两张照片制作成酒店大堂双人视频；布局预览免费，MP4视频生成付费。',
+    features: ['Two-photo duo videos', 'Free photo-layout previews', 'Paid 1–15 second MP4 generation'],
+    features_zh: ['两张照片生成双人视频', '免费照片布局预览', '付费生成1–15秒MP4视频'],
+    url: 'https://www.lobbyclip.com/',
+    popular: 0, // Unranked candidate; no usage or rating claim.
+    date: '2026-10-10',
+  },
+  {
     id: 'chatgpt',
     name: 'ChatGPT',
     name_zh: 'ChatGPT',
